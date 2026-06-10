@@ -66,6 +66,7 @@ You must enforce:
 ---
 
 Username: admin
+
 Password: password
 
 
