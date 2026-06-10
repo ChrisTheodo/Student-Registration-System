@@ -7,8 +7,8 @@ Create a console application in C# to manage students, courses, and enrollments 
 
 ## Requirements
 
-### 1. Student Management
-Create a `Student` class with:
+###  Student Management
+Create a Student class with:
 - StudentId (int, unique)
 - FullName (string)
 - DateOfBirth (DateTime)
@@ -24,8 +24,8 @@ You must implement:
 
 ---
 
-### 2. Course Management
-Create a `Course` class with:
+### Course Management
+Create a Course class with:
 - CourseId (int, unique)
 - Title (string)
 - Description (string)
@@ -40,8 +40,8 @@ You must implement:
 
 ---
 
-### 3. Enrollment Management
-Create an `Enrollment` class with:
+### Enrollment Management
+Create an Enrollment class with:
 - StudentId (int)
 - CourseId (int)
 - Status (Active,Completed,Dropped)
@@ -63,19 +63,7 @@ You must enforce:
 - StudentId and CourseId must exist before enrollment
 - Do not allow duplicate emails for students
 
----
 
-## Technical Requirements
-- Use C# Console Application
-- Use lists (`List<T>`) for storage (no database)
-- Use separate classes for logic (do not put everything in `Program.cs`)
-- Use proper OOP principles
 
----
 
-## Optional (Hard Mode)
-If you want extra challenge:
-- Add input validation (no empty strings, valid email format)
-- Add search by name (partial match)
-- Add sorting (students by name, courses by credits)
-- Add a simple menu system with loops
+
