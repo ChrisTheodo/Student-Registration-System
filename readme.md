@@ -63,7 +63,9 @@ You must enforce:
 - StudentId and CourseId must exist before enrollment
 - Do not allow duplicate emails for students
 
+---
 
-
+Username: admin
+Password: password
 
 
